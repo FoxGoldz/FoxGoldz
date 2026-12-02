@@ -26,4 +26,18 @@ Estou desenvolvendo projetos em HTML e CSS, com foco em:
 ### Oportunidades
 
 Busco oportunidades de entrada e trabalhos freelancer em
-desenvolvimento web e criação digital.****
+desenvolvimento web e criação digital.
+
+ Projeto em destaque
+
+ ☕ Café Aurora
+
+Página de uma cafeteria fictícia, criada como projeto de estudo
+em HTML e CSS.
+
+- Layout com texto e fotografia lado a lado.
+- Adaptação para celulares usando media queries.
+- Cardápio organizado com CSS Grid.
+- Navegação entre seções e estilos de foco para teclado.
+
+[Ver o código do projeto](https://github.com/FoxGoldz/cafe-aurora)
