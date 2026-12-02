@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá! Sou Jorge, também conhecido como Fox 🦊
 
-<!--
-**FoxGoldz/FoxGoldz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou de São Luís, Maranhão, e estou buscando minha primeira
+oportunidade profissional em tecnologia e criação digital.
 
-Here are some ideas to get you started:
+Tenho interesse em desenvolvimento de interfaces, edição de
+imagens e vídeos e projetos ligados a jogos e comunidades online.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Conhecimentos
+
+- HTML e CSS para construção e estilização de páginas.
+- Conhecimentos básicos de JavaScript.
+- Edição de imagens com Adobe Photoshop.
+- Edição de vídeos com Adobe Premiere.
+- Inglês básico.
+
+### Meu foco
+
+Estou desenvolvendo projetos em HTML e CSS, com foco em:
+
+- Páginas adaptadas para celular e computador.
+- Organização de conteúdo com HTML semântico.
+- Estilização com Flexbox e Grid.
+- Interfaces claras e fáceis de navegar.
+
+### Oportunidades
+
+Busco oportunidades de entrada e trabalhos freelancer em
+desenvolvimento web e criação digital.****
